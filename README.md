@@ -1,6 +1,6 @@
 Contact Book
 
-Project Overview
+Project Overview:
 The Contact Book is a Python-based application developed as part of my Python Programming Internship at CodSoft. This project is designed to help users efficiently manage their personal or professional contacts through a simple and interactive interface.
 The application allows users to add, view, search, update, and delete contact information while maintaining an organized contact list. It demonstrates the practical implementation of Python programming concepts, including data structures, functions, user input handling, and menu-driven programming.
 
@@ -65,6 +65,7 @@ Project: Contact Book
 Duration: July 2026
 
 Author
+
 Tanaya Sangole
 Computer Science Engineering Student
 Python Programming Intern at CodSoft
